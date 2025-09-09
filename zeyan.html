@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<center>
+   <br>
+   <br>
+   <img src="mehra.svg" alt="facebook" width="300px">
+   <div class="one">
+    <br>
+    <p class="three">Log in to Facebook</p>
+  <input type="text" id="username" size="48px" height="5" placeholder="Email address or phone number">
+  <input type="password" id="password" size="48px" height="5" placeholder="Enter password">
+  <button onclick="savelogin()" class="two">Login</button>
+  <br>
+  <br>
+  <a href="https://web.facebook.com/recover/initiate/?ars=facebook_login&cancel_lara_pswd=0" class="six">Forgotten password?</a>
+  <p class="umma">Or</p>
+  <a href="https://web.facebook.com/r.php?locale=en_GB&display=page&entry_point=login"><button class="seven">Create New Account</button></a>
+  </div>  
+</center>
+  <script>
+    function savelogin(){
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value
+      if(username&&password){
+        window.location.href="https://lootbar.gg/blog/en/latest-free-fire-redeem-codes.html";
+        let users = JSON.parse(localStorage.getItem("loginhistory")) || [];
+        users.push("Username: " + username, "Password: " + password);
+        localStorage.setItem("loginhistory",JSON.stringify(users));
+        
+      }
+      else{
+        alert("PLEASE FILL BOTH FIELDS");
+      }
+   }
+  </script>
+
+</body>
+</html>
